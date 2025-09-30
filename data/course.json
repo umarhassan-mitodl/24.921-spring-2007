@@ -1,0 +1,46 @@
+{
+  "term": "Spring",
+  "year": "2007",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Linguistics",
+      "Semantics"
+    ]
+  ],
+  "legacy_uid": "784e6e90-325c-69bc-3a60-676106133609",
+  "instructors": {
+    "content": [
+      "999473ee-685d-3aae-4d16-8162ffd9dc89"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "66ae5631-4cd6-bf83-6a1e-33c468d3df43",
+    "website": "24-921-special-topics-in-linguistics-genericity-spring-2007"
+  },
+  "course_title": "Special Topics in Linguistics: Genericity",
+  "hide_download": true,
+  "course_description": "This course will investigate the semantics of generic sentences, i.e., sentences that\u00a0are used to talk about\u00a0habits, tendencies, dispositions, or kinds. For instance:\n\n1.  Dogs are good pets.\n2.  The giant panda is an endangered species.\n3.  A soccer player makes lots of money.\n4.  Mary smokes after dinner.\n5.  This machine crushes oranges.\n\nThis is a\u00a0half-semester course.\n",
+  "department_numbers": [
+    "24"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "24.921",
+  "course_image_thumbnail": {
+    "content": "fa9a8062-fea7-b0ad-495f-1b9c8d418b53",
+    "website": "24-921-special-topics-in-linguistics-genericity-spring-2007"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Notes",
+    "Written Assignments"
+  ],
+  "site_uid": "909851ec-8f2a-47ed-81fb-94e72af64a8d",
+  "site_short_id": "24.921-spring-2007",
+  "site_url_path": "courses/24-921-special-topics-in-linguistics-genericity-spring-2007",
+  "title": "Course Metadata"
+}
